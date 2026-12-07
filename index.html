@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071713">
+  <title>Confluent Canal Commutator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Confluent Canal Commutator home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>CONFLUENT</strong><small>CANAL COMMUTATOR</small></span>
+      </a>
+      <nav class="level-nav" id="level-nav" aria-label="Choose level"></nav>
+      <div class="top-actions">
+        <button class="quiet-button" id="restart-button" title="Restart level (R)">↻ <span>Restart</span></button>
+        <button class="quiet-button pause-button" id="pause-button" title="Pause (Esc)">Ⅱ <span>Pause</span></button>
+      </div>
+    </header>
+
+    <section class="mission-bar" aria-label="Current level">
+      <div class="mission-copy">
+        <div class="eyebrow"><span class="live-dot"></span><span id="level-kicker">DELTA TRANSMISSION / LEVEL 01</span></div>
+        <h1 id="level-name">Calm Waters</h1>
+      </div>
+      <p class="objective" id="level-objective"></p>
+      <div class="readouts">
+        <div class="readout"><span class="readout-label">FLOW WINDOW</span><strong id="timer-readout">--:--</strong></div>
+        <div class="readout status-readout"><span class="readout-label">LINE STATUS</span><strong id="status-readout"><i></i> STANDBY</strong></div>
+      </div>
+    </section>
+
+    <section class="board-wrap" aria-label="Aqueduct circuit">
+      <canvas id="game-canvas" width="1000" height="600" aria-label="Aqueduct map. Select a switch with a mouse or arrow keys, then press Enter or Space to flip it."></canvas>
+      <div class="board-corner corner-tl">DELTA GRID <b>04° 18′ N</b></div>
+      <div class="board-corner corner-tr" id="mechanic-readout">CANAL PRESSURE <b>NOMINAL</b></div>
+      <div class="board-corner corner-bl" id="selection-readout">SWITCH FOCUS <b>—</b></div>
+      <div class="board-corner corner-br">CURRENT <b>DC / 24V</b></div>
+
+      <section class="overlay active" id="intro-overlay" aria-labelledby="intro-title">
+        <div class="overlay-card intro-card">
+          <div class="overlay-kicker">A DELTA CIRCUIT PUZZLE <span>—</span> 5 LEVELS</div>
+          <h2 id="intro-title">Keep the current<br><em>finding its way.</em></h2>
+          <p id="intro-description"></p>
+          <div class="brief-grid">
+            <div><span class="brief-number">01</span><span><b>FLIP</b><small>Choose a channel at each brush switch.</small></span></div>
+            <div><span class="brief-number">02</span><span><b>READ THE FLOW</b><small>Rotors turn; gates open and close.</small></span></div>
+            <div><span class="brief-number">03</span><span><b>DELIVER</b><small>Reach every lit target before time drains.</small></span></div>
+          </div>
+          <div class="intro-footer">
+            <p><kbd>←</kbd><kbd>→</kbd> select <kbd>ENTER</kbd> flip <kbd>R</kbd> restart <kbd>ESC</kbd> pause<br><span>Mouse: click a switch to flip it</span></p>
+            <button class="primary-button" id="start-button">Energize line <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="overlay hidden" id="pause-overlay" aria-labelledby="pause-title">
+        <div class="overlay-card compact-card">
+          <div class="overlay-kicker">TRANSMISSION HOLD</div>
+          <h2 id="pause-title">Line paused.</h2>
+          <p>Take a moment to read the channels. The flow timer will resume with the circuit.</p>
+          <p class="pause-controls"><kbd>←</kbd><kbd>→</kbd> or <kbd>↑</kbd><kbd>↓</kbd> select · <kbd>ENTER</kbd>/<kbd>SPACE</kbd> flip<br>Click any switch to flip it · <kbd>R</kbd> restart · <kbd>ESC</kbd> resume</p>
+          <button class="primary-button" id="resume-button">Resume current <span>↗</span></button>
+        </div>
+      </section>
+
+      <section class="overlay hidden" id="result-overlay" aria-labelledby="result-title">
+        <div class="overlay-card compact-card">
+          <div class="overlay-kicker" id="result-kicker">TRANSMISSION COMPLETE</div>
+          <h2 id="result-title">A clear run.</h2>
+          <p id="result-message"></p>
+          <div class="result-actions">
+            <button class="primary-button" id="result-primary">Next level <span>↗</span></button>
+            <button class="secondary-button" id="result-restart">Run it again</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <footer class="bottom-bar">
+      <div class="legend">
+        <span><i class="legend-line live"></i> LIVE CHANNEL</span>
+        <span><i class="legend-line"></i> CHANNEL</span>
+        <span><i class="legend-gate">×</i> SILTED / CLOSED</span>
+        <span><i class="legend-target">◎</i> RECEIVER</span>
+      </div>
+      <div class="field-note" id="field-note">Select a brush switch to inspect its route.</div>
+      <div class="footer-controls"><kbd>←</kbd><kbd>→</kbd> SWITCH <span>·</span> <kbd>↵</kbd> FLIP <span>·</span> <kbd>R</kbd> RESET</div>
+    </footer>
+  </main>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
