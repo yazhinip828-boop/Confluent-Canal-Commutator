@@ -1,2 +1,4 @@
 # Confluent Canal Commutator
 A 2D game project built with HTML,CSS, and javaScript.
+## Controls
+Click or tap in the game to play.
