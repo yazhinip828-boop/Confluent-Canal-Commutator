@@ -8,3 +8,5 @@ Complete each level by guiding the flow to the target.
 Open 'index.html' in a web browser.
 ## Built With 
 HTML, CSS, and JavaScript.
+## Levels 
+Play through the levels in order.
