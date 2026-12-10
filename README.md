@@ -6,3 +6,5 @@ Click or tap in the game to play.
 Complete each level by guiding the flow to the target.
 ## How to Run
 Open 'index.html' in a web browser.
+## Built With 
+HTML, CSS, and JavaScript.
