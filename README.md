@@ -10,3 +10,5 @@ Open 'index.html' in a web browser.
 HTML, CSS, and JavaScript.
 ## Levels 
 Play through the levels in order.
+## Notes 
+More updates coming soon.
