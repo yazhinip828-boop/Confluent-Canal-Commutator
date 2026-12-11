@@ -14,3 +14,4 @@ Play through the levels in order.
 More updates coming soon.
 Version: 0.1.0
 Status: In Progress 
+Platform: Web Browser
