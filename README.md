@@ -19,3 +19,4 @@ Genre: 2D Puzzle
 Input: Mouse or Touch 
 Engine: HTML5 Canvas
 Objective: Connect the canal flow to the target
+Features: Level progression, pause, and restart controls
