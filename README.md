@@ -21,3 +21,4 @@ Engine: HTML5 Canvas
 Objective: Connect the canal flow to the target
 Features: Level progression, pause, and restart controls
 Starting Level: Calm Waters
+Core Files: index.html, styles.css, game.js, levels.js
