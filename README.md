@@ -17,3 +17,4 @@ Status: In Progress
 Platform: Web Browser
 Genre: 2D Puzzle
 Input: Mouse or Touch 
+Engine: HTML5 Canvas
