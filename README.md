@@ -23,3 +23,4 @@ Features: Level progression, pause, and restart controls
 Starting Level: Calm Waters
 Core Files: index.html, styles.css, game.js, levels.js
 Board: Aqueduct circuit
+HUD: Live flow status and level readouts
