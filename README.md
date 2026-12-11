@@ -25,3 +25,4 @@ Core Files: index.html, styles.css, game.js, levels.js
 Board: Aqueduct circuit
 HUD: Live flow status and level readouts
 Theme Color: #071713
+Game Title: Confluent Canal Commutator
